@@ -1,0 +1,6 @@
+// 2D quadtree rejects off-screen nodes
+function quadtreeCull(QuadNode* n, Rect view, Array<Object*>& out) {
+    if (!intersects(n.bounds, view)) return;
+    if (n.isLeaf) { for (auto* o : n.objects) out.push_back(o); return; }
+    for (auto* c : n.children) quadtreeCull(c, view, out);  // <-- hierarchical 2D
+}

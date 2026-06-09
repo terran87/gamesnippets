@@ -1,0 +1,6 @@
+# Rotate around focal point
+func orbit_camera(Camera& c, vec3 target, float yaw, float pitch, float dist) -> void:
+	c.pos.x = target.x + cos(pitch) * sin(yaw) * dist
+	c.pos.y = target.y + sin(pitch) * dist
+	c.pos.z = target.z + cos(pitch) * cos(yaw) * dist  # <-- spherical coords
+	c.view = lookAt(c.pos, target, up)

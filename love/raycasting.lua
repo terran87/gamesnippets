@@ -1,0 +1,8 @@
+-- Cast ray, find nearest hit
+bool raycast(Vec3 origin, Vec3 dir, float maxT, Hit& hit) 
+    for _, obj in ipairs(objects) 
+        float t;
+        if (intersect(origin, dir, obj.bounds, t) && t < hit.t)
+            hit = obj, t;  -- <-- first hit along ray
+    
+    return hit.valid;

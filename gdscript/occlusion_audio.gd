@@ -1,0 +1,4 @@
+# Low-pass/damp when obstacle between source and listener
+float occlusion(vec3 src, vec3 listener)
+if (rayBlocked(src, listener)) return 0.3f  # <-- muffled through wall
+return 1.0f

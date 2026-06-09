@@ -1,0 +1,6 @@
+// Precise collision on candidate pairs
+void narrowPhase(const List<Pair>& pairs) {
+    for (auto [a,b] : pairs)
+        if (detailedContact(a, b, contact))  // <-- GJK/EPA etc.
+            resolve(contact);
+}

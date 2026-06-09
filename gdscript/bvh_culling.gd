@@ -1,0 +1,6 @@
+# Traverse bounding volume hierarchy
+func bvh_cull(BVHNode* n, Frustum f, std::vector<Mesh*>& vis) -> void:
+	if (!intersects(n->aabb, f)) return
+	if (n->isLeaf) { vis.push_back(n->mesh); return; }
+	bvhCull(n->left, f, vis)
+	bvhCull(n->right, f, vis)  # <-- SAH tree traversal

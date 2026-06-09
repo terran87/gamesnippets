@@ -1,0 +1,5 @@
+-- Precise collision on candidate pairs
+function narrowPhase(const std::vector<Pair>& pairs) 
+    for (auto [a,b] : pairs)
+        if (detailedContact(a, b, contact))  -- <-- GJK/EPA etc.
+            resolve(contact);

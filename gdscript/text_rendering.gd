@@ -1,0 +1,6 @@
+# Glyph quads from font atlas
+func draw_text(const char* s, float x, float y) -> void:
+	for (; *s; ++s)
+	Glyph g = font.glyphs[*s]
+	drawQuad(x + g.xoff, y + g.yoff, g.w, g.h, g.u0, g.v0, g.u1, g.v1)  # <-- atlas glyph
+	x += g.advance

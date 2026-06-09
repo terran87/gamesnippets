@@ -1,0 +1,5 @@
+# Render to float buffer, values can exceed 1.0
+func setup_hdr() -> void:
+	bindFramebuffer(hdrFBO)  # RGBA16F
+	clearColor(0, 0, 0, 1)
+	renderScene()  # <-- sun intensity 10.0 stored without clamp
