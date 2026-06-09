@@ -1,19 +1,18 @@
-# Game engine teknikker — kodeeksempler
+# Game engine techniques — code examples
 
-En samling minimale kodeeksempler som viser **kjernen** i vanlige spillmotor-teknikker. Målet er å forstå *hvordan* ting fungerer, uten full engine-setup eller boilerplate.
+A collection of minimal code examples showing the **core** of common game engine techniques. The goal is to understand *how* things work, without full engine setup or boilerplate.
 
-Teknikkene er listet opp i [list.md](list.md) — for tiden **244 stk.** fordelt på 18 kategorier (rendering, fysikk, AI, nettverk, osv.).
+Currently **244 techniques** across 18 categories (rendering, physics, AI, networking, etc.).
 
-## Struktur
+## Structure
 
-Hvert språk eller rammeverk har sin egen mappe med én fil per teknikk:
+Each language or framework has its own folder with one file per technique:
 
 ```
 play/
-├── list.md
 ├── README.md
-├── cpp/          # Generisk C++
-├── rust/         # Generisk Rust
+├── cpp/          # Generic C++
+├── rust/         # Generic Rust
 ├── gdscript/     # Godot
 ├── bevy/         # Bevy (Rust ECS)
 ├── raylib/       # raylib (C)
@@ -27,11 +26,11 @@ play/
 └── ...
 ```
 
-Filnavn følger samme mønster på tvers av mapper: `snake_case` basert på teknikknavnet.
+Filenames use the same `snake_case` pattern across folders, based on the technique name.
 
-## Språk og rammeverk
+## Languages and frameworks
 
-| Språk / rammeverk | Mappe | Status | Dokumentasjon |
+| Language / framework | Folder | Status | Documentation |
 |---|---|---|---|
 | C++ | [cpp/](cpp/) | ✅ 244 snippets | [cpp/README.md](cpp/README.md) |
 | Rust | [rust/](rust/) | ✅ 244 snippets | [rust/README.md](rust/README.md) |
@@ -53,20 +52,20 @@ Filnavn følger samme mønster på tvers av mapper: `snake_case` basert på tekn
 | Odin | [odin/](odin/) | ✅ 244 snippets | [odin/README.md](odin/README.md) |
 | CryEngine | [cryengine/](cryengine/) | ✅ 244 snippets | [cryengine/README.md](cryengine/README.md) |
 
-## Hva er i hver snippet?
+## What's in each snippet?
 
-- **20–60 linjer** — bare det essensielle
-- **Én linje kommentar** øverst som forklarer teknikken
-- **Markører** (`// <--`, `# <--`, `-- <--`) der den interessante logikken skjer
-- **Pseudo-kode** — viser mønsteret, ikke et komplett prosjekt
+- **20–60 lines** — only the essentials
+- **One-line comment** at the top explaining the technique
+- **Markers** (`// <--`, `# <--`, `-- <--`) where the interesting logic happens
+- **Pseudo-code** — shows the pattern, not a complete project
 
-## Kom i gang
+## Getting started
 
-1. Se oversikten i [list.md](list.md)
-2. Velg språk/rammeverk i tabellen over
-3. Åpne README-en i mappen for lenker til alle filer
+1. Pick a language or framework from the table above
+2. Open the README in that folder for links to all files
+3. Open a snippet file and look for the marker comments
 
-| Rammeverk | Start her |
+| Framework | Start here |
 |---|---|
 | Godot | [gdscript/README.md](gdscript/README.md) |
 | Bevy | [bevy/README.md](bevy/README.md) |
@@ -76,6 +75,6 @@ Filnavn følger samme mønster på tvers av mapper: `snake_case` basert på tekn
 | LÖVE | [love/README.md](love/README.md) |
 | CryEngine | [cryengine/README.md](cryengine/README.md) |
 
-## Bidra / utvide
+## Contributing
 
-Nye språk legges til som egen mappe med én fil per teknikk i `list.md` og en `README.md` med lenker.
+Add a new folder with one file per technique and a `README.md` with links. Filenames should match across folders, e.g. `cpp/deferred_rendering.cpp` and `rust/deferred_rendering.rs`.
